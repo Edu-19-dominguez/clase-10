@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "marca": "Samsung",
+    "modelo": "Galaxy S24",
+    "precio": 1200000,
+    "stock": 10,
+    "imagen": "img/s24.jpg"
+  },
+  {
+    "id": 2,
+    "marca": "Samsung",
+    "modelo": "Galaxy A55",
+    "precio": 750000,
+    "stock": 8,
+    "imagen": "img/a55.jpg"
+  },
+  {
+    "id": 3,
+    "marca": "Samsung",
+    "modelo": "Galaxy Z Flip 6",
+    "precio": 2200000,
+    "stock": 4,
+    "imagen": "img/zflip6.jpg"
+  },
+  {
+    "id": 4,
+    "marca": "Apple",
+    "modelo": "iPhone 15",
+    "precio": 1800000,
+    "stock": 5,
+    "imagen": "img/iphone15.jpg"
+  },
+  {
+    "id": 5,
+    "marca": "Apple",
+    "modelo": "iPhone 16",
+    "precio": 2200000,
+    "stock": 3,
+    "imagen": "img/iphone16.jpg"
+  },
+  {
+    "id": 6,
+    "marca": "Motorola",
+    "modelo": "Edge 50",
+    "precio": 900000,
+    "stock": 8,
+    "imagen": "img/edge50.jpg"
+  },
+  {
+    "id": 7,
+    "marca": "Motorola",
+    "modelo": "Moto G85",
+    "precio": 620000,
+    "stock": 12,
+    "imagen": "img/g85.jpg"
+  },
+  {
+    "id": 8,
+    "marca": "Xiaomi",
+    "modelo": "Redmi Note 13",
+    "precio": 580000,
+    "stock": 9,
+    "imagen": "img/note13.jpg"
+  },
+  {
+    "id": 9,
+    "marca": "Xiaomi",
+    "modelo": "Poco X6",
+    "precio": 700000,
+    "stock": 7,
+    "imagen": "img/pocox6.jpg"
+  }
+]
